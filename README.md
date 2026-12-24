@@ -1,4 +1,20 @@
-# SiteChat AI
+# 🤖 SiteChat AI – Full-Stack Website RAG Platform
+
+[![Live Demo](https://img.shields.io/badge/LIVE%20DEMO-%F0%9F%9A%80-F97316?style=for-the-badge)](https://site-chat-ai-khaki.vercel.app)
+
+![Python](https://img.shields.io/badge/PYTHON-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+![FastAPI](https://img.shields.io/badge/FASTAPI-0.115-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+![MongoDB Atlas](https://img.shields.io/badge/MONGODB-ATLAS%20VECTOR-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+![Google Gemini](https://img.shields.io/badge/GEMINI-3.5%20FLASH%20LITE-FF2E3B?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+![React](https://img.shields.io/badge/REACT-19%20%2B%20TS-61DAFB?style=for-the-badge&logo=react&logoColor=0B0B0F)
+
+![Playwright](https://img.shields.io/badge/PLAYWRIGHT-SCRAPER-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+
+![Tailwind CSS](https://img.shields.io/badge/TAILWIND-GLASSMORPHISM-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 **SiteChat AI** is a production-ready, full-stack Retrieval-Augmented Generation (RAG) platform that scrapes any website, splits its content into smart semantic chunks, generates vector embeddings, stores them in **MongoDB Atlas Vector Search**, and lets users chat with the website using real-time streaming responses and clickable inline citations.
 
