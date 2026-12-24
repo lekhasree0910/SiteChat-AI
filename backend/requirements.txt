@@ -1,0 +1,26 @@
+# Web framework & ASGI server
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+pydantic==2.11.4
+pydantic-settings==2.9.1
+python-dotenv==1.1.0
+
+# MongoDB async + sync (Atlas Vector Search compatible)
+motor==3.7.0
+pymongo==4.10.1
+dnspython==2.7.0
+
+# HTTP, Scraping & HTML->Markdown
+httpx==0.28.1
+beautifulsoup4==4.13.4
+lxml==5.4.0
+markdownify==1.1.0
+playwright==1.52.0
+
+# AI Providers (Google Gemini default + OpenAI optional)
+google-genai==1.15.0
+openai==1.79.0
+
+# Text processing & resilience
+tiktoken==0.9.0
+tenacity==9.1.2
